@@ -1,0 +1,12 @@
+
+streamlit
+fastapi
+uvicorn[standard]
+requests
+pandas
+numpy
+scikit-learn
+pillow
+python-dotenv
+pydantic
+python-multipart
